@@ -7,12 +7,8 @@
       "id": "youtube-kids",
       "name": "YouTube Kids",
       "version": "11.47.542",
-      "description": "O aplicativo oferece um ambiente seguro e personalizado para crianças explorarem conteúdos conforme seu desenvolvimento:
-Modos de idade: Ajuste a experiência entre os modos Pré-escolar, Crianças menores, Crianças maiores ou Somente conteúdo aprovado.
-Controles dos pais: Personalize filtros, acompanhe o histórico na guia Assistir novamente, sinalize vídeos inadequados e defina limites de tempo de tela com o timer embutido.
-Informações gerais: O app requer configuração familiar, pode exibir conteúdo comercial de criadores e segue os avisos de privacidade do Google e do YouTube Kids.
-",
-      "icon": "icons/youtube-kids.png",
+      "description": "O aplicativo oferece um ambiente seguro e personalizado para crianças explorarem conteúdos conforme seu desenvolvimento: Modos de idade: Ajuste a experiência entre os modos Pré-escolar, Crianças menores, Crianças maiores ou Somente conteúdo aprovado. Controles dos pais: Personalize filtros, acompanhe o histórico na guia Assistir novamente, sinalize vídeos inadequados e defina limites de tempo de tela com o timer embutido. Informações gerais: O app requer configuração familiar, pode exibir conteúdo comercial de criadores e segue os avisos de privacidade do Google e do YouTube Kids.",
+      "icon": "icons/youtube-kids.pnhttps://github.com/ftblroms1q/hotel-store-server/releases/download/youtube-kids/com.google.android.apps.youtube.kids_11.47.542-170710012_minAPI24.arm64-v8a.armeabi-v7a.x86.x86_64.nodpi._apkmirror.com.apkg",
       "download_url": "",
       "category": "Entreteinimento"
     }
